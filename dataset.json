@@ -86,5 +86,13 @@
     "url": "https://venejugosserver.github.io/CATALOGO-1/",
     "acceso": "publico",
     "descripcion": "Es de prueba***** OJO*****"
+  },
+  {
+    "id": 1795548802642,
+    "nombre": "RENTABILIDAD NMS-VENEJUGOS",
+    "categoria": "GERENCIA",
+    "url": "https://venejugosserver.github.io/RENTABILIDAD/#ventas",
+    "acceso": "gerencia",
+    "descripcion": "MUESTRA INVENTARIO VENTAS Y RENTABILIDAD"
   }
 ]
