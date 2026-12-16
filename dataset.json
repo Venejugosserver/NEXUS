@@ -94,5 +94,13 @@
     "url": "https://venejugosserver.github.io/RENTABILIDAD/#ventas",
     "acceso": "gerencia",
     "descripcion": "MUESTRA INVENTARIO VENTAS Y RENTABILIDAD"
+  },
+  {
+    "id": 1797451144743,
+    "nombre": "CONSOLIDADO DE ALMACEN",
+    "categoria": "ALMACEN",
+    "url": "https://venejugosserver.github.io/CONSOLIDADO-DE-ALMACEN/?version=2f62340#validacion",
+    "acceso": "publico",
+    "descripcion": "EL CONSOLIDADO"
   }
 ]
